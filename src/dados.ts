@@ -44,8 +44,10 @@ export const projetos: Projeto[] = [
   {
     id: 2,
     titulo: "Controle de gastos pessoais",
-    descricao: "Em construção.",
+    descricao:
+      "Aplicação para registrar receitas e despesas do mês, com resumo e filtros feita com React, TypeScript e Tailwind.",
     tecnologias: ["React", "TypeScript", "Tailwind"],
-    emAndamento: true,
+    emAndamento: false,
+    link: "https://github.com/brenoGoya/controle-gastos",
   },
 ];
