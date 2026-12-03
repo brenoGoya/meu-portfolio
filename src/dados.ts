@@ -50,4 +50,14 @@ export const projetos: Projeto[] = [
     emAndamento: false,
     link: "https://github.com/brenoGoya/controle-gastos",
   },
+
+  {
+    id: 3,
+    titulo: "Explorador de nomes do Brasil",
+    descricao:
+      "Aplicação que mostra a popularidade de nomes por década com dados do Censo 2010 do IBGE, com comparação de até 3 nomes, ranking e favoritos.",
+    tecnologias: ["React", "TypeScript", "Tailwind", "API do IBGE"],
+    emAndamento: false,
+    link: "https://github.com/brenoGoya/explorador-nomes",
+  },
 ];
